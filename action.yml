@@ -36,7 +36,7 @@ runs:
       uses: curlewlabs-com/action-run-lint@784766514770480dde6a6c93c4ede2e30f3b3b26 # v0.2.0
     - name: actions-silent-lint
       if: ${{ !cancelled() }}
-      uses: curlewlabs-com/actions-silent-lint@ccdba5f8fecaa5b95bb2223598a406a9a727a42c # v0.2.1
+      uses: curlewlabs-com/actions-silent-lint@d393fc14a1ef291ebcf43113b7e701300a708ac3 # v0.3.0
     - name: Install the pinned tools
       id: tools
       if: ${{ !cancelled() }}
