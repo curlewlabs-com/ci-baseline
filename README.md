@@ -198,6 +198,24 @@ pin its own to run the same check, in `package.json`, a requirements file or a
 pre-commit configuration: two versions disagree about the same file whenever
 their pins differ.
 
+### Tool declaration formats
+
+Readers and update tools may parse the tool names and pins in these files.
+
+- [`lib/install-tools.sh`](lib/install-tools.sh) puts a `# renovate:` comment
+  with `datasource=` and `depName=` immediately above each pin. The next line
+  is `NAME_VERSION=<version>`, `NAME_COMMIT=<sha> # <tag>` for `pin=digest`,
+  or `NAME_VERSION=<tag>@sha256:<digest>` for `pin=image`.
+- [`action.yml`](action.yml) pins actions in `runs.steps` with
+  `uses: owner/repo@<sha> # <tag>`.
+- [`lib/rubocop/Gemfile`](lib/rubocop/Gemfile) declares the gem and its exact
+  version as `gem "<name>", "<version>"`.
+- [`lint/package.json`](lint/package.json) maps npm package names to exact
+  version strings in `dependencies`.
+
+Moving these declarations or changing their documented format is a breaking
+change for readers and must be called out in the release notes.
+
 ## What a repository configures
 
 Formatting and lint rules are the repository's, read from where each tool looks
