@@ -28,7 +28,7 @@ PYRIGHT_VERSION=1.1.414
 # shell-trap-lint is fetched as a commit, which git verifies by its name, so
 # it has no digest below; the tag beside it is the release that commit is.
 # renovate: datasource=github-tags depName=curlewlabs-com/shell-trap-lint pin=digest
-SHELL_TRAP_LINT_COMMIT=be88d4e0221f25b92659bb2d4ecded1a2acb490f # v0.1.5
+SHELL_TRAP_LINT_COMMIT=f2874313649ef686de4467e864c9bbfcab5033d3 # v0.2.0
 # The official Ruby image RuboCop runs in, by tag and by the digest of its
 # multi-architecture index, which is what is pulled; the tag is for a reader
 # and for the update. Pulled from the Amazon ECR Public mirror of Docker's
