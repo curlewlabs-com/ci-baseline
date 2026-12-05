@@ -43,6 +43,7 @@ not worth having.
 
 The `minimatch` override in `lint/package.json` keeps the ESLint toolchain on a
 release past [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249)
+and [GHSA-3924-r96c-gp9w](https://github.com/advisories/GHSA-3924-r96c-gp9w)
 while typescript-eslint still asks for the 10.x line. Remove the override once
 the toolchain accepts the patched 11.x release through its own constraints.
 Regenerate `lint/package-lock.json` and confirm every resolved minimatch copy
