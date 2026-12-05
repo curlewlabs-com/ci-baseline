@@ -41,12 +41,12 @@ resolves to, rewrites [`lint/rules.txt`](lint/rules.txt) in the same change:
 changed tree. A rule turned off names, beside it, what it reported that made it
 not worth having.
 
-`lint/package.json`'s `overrides` holds `minimatch` at 11.0.9, a release past
-[GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249),
-because the pinned `eslint` and `typescript-eslint` still ask for the 10.x line.
-Remove the override in the change that moves that pair to releases that ask
-for 11.0.1 or later themselves, so it cannot hold `minimatch` below what they
-need.
+The `minimatch` override in `lint/package.json` keeps the ESLint toolchain on a
+release past [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249)
+while typescript-eslint still asks for the 10.x line. Remove the override once
+the toolchain accepts the patched 11.x release through its own constraints.
+Regenerate `lint/package-lock.json` and confirm every resolved minimatch copy
+retains the security fixes before merging the removal.
 
 ## Conventions
 
