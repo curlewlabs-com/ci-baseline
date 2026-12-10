@@ -3,7 +3,7 @@
 # its own pinned one on this repository as on every other. Nothing here is a
 # runtime dependency: tools/ runs on the standard library.
 ast-serialize==0.13.1
-librt==0.16.0
+librt==0.17.0
 mypy==2.4.1
 mypy-extensions==1.2.0
 pathspec==1.1.1
