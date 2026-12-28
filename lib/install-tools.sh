@@ -22,7 +22,7 @@ SHFMT_VERSION=v3.15.0
 # renovate: datasource=github-releases depName=bazel-contrib/buildtools
 BUILDIFIER_VERSION=v10.2.0
 # renovate: datasource=npm depName=prettier
-PRETTIER_VERSION=3.10.2
+PRETTIER_VERSION=3.10.3
 # renovate: datasource=npm depName=pyright
 PYRIGHT_VERSION=1.1.414
 # shell-trap-lint is fetched as a commit, which git verifies by its name, so
@@ -58,7 +58,7 @@ BUILDIFIER_SHA256_AARCH64=e33b41bdb36eca5dfa69647333f4f148272654b98cddcea12f38fa
 # prettier and pyright are each JavaScript with no dependencies (pyright's
 # one optional dependency is for macOS), so one tarball serves every
 # architecture.
-PRETTIER_SHA256=1b5f00bec9340b1f41217c4a094f418c6a1401f1549b640f15404fab6a1953bb
+PRETTIER_SHA256=ffa3b7561988ecf005bf73684c2a04364470f11c8c12834224bc8915d797467c
 PYRIGHT_SHA256=bf5f473f6167c0d14175492c3263d783b4489a6956e1c06c18e15228e3a3fa42
 
 case "$(uname -s)-$(uname -m)" in
